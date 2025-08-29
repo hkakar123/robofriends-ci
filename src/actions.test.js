@@ -6,7 +6,7 @@ import { thunk } from 'redux-thunk'
 export const mockStore = configureMockStore([thunk]);
 
 describe('actions', () => {
-  it('should create an action to search', () => {
+  it('shoduld create an action to search', () => {
     const text = 'Finish docs'
     const expectedAction = {
       type: types.CHANGE_SEARCHFIELD,
